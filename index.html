@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather App</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
@@ -13,14 +13,29 @@
     <div class="card">
         <h1 class="title">Weather Lookup</h1>
         <form id="search-form">
-            <input type="text" id="CityInput" placeholder="Enter a City(e.g..Tokyo)">
+            <input type="text" id="CityInput" placeholder="Enter a City(e.g..Tokyo)" />
             <button type="submit">Search</button>
-
         </form>
         <p id="Error-message"></p>
-        <h2 id="weather"></h2>
-    </div>
+        <!-- <h2 id="weather"></h2> -->
+        <div class="response hide" id="response_container">
+            <h2 id="city"></h2>
+            <h4 id="country"></h4>
 
+            <h1 class="temperature" id="temperature"></h1>
+
+            <div class="extras">
+                <div class="detail">
+                    <h4>Humidity</h4>
+                    <h5 id="humidity"></h5>
+                </div>
+                <div class="detail">
+                    <h4>Wind Speed</h4>
+                    <h5 id="windSpeed"></h5>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 
 </html>

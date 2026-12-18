@@ -1,44 +1,93 @@
-
 * {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: bisque;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items:center;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-color: bisque;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .card {
-    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
-    padding: 32px;
-    background-color:white;
-    border-radius: 16px;
-    max-width: 400px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  padding: 32px;
+  background-color: white;
+  border-radius: 16px;
+  max-width: 400px;
 }
-.title{
-    font-size:24px;
-    margin-bottom: 20px;
-    text-align: center;
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
 }
-#search-form input{
-    padding: 0.65rem 0.85rem;
-    border-radius: 8px;
-    border: 1px solid #cbd5e1;
-
+#search-form input {
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
 }
 
 #search-form button {
-    padding: 0.65rem 1.1rem;
-    font-size: 1rem;
-    font-weight: 600;
-    color: #ffffff;
-    background-color: #0284c7;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: background-color 10s;
+  padding: 0.65rem 1.1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #0284c7;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 10s;
+}
+.response h2 {
+  text-align: center;
+  font-size: 1.4rem;
+}
+.response h4 {
+  text-align: center;
+  padding-top: 5px;
+  color: chocolate;
+}
+.response {
+  padding-top: 32px;
+  margin-top: 32px;
+  border-top: 1px solid #95a7bf;
+}
+.temperature {
+  color: #0284c7;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  text-align: center;
+  font-size: 48px;
+}
+
+.extras {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: gainsboro;
+}
+
+.detail h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding-top: 0px;
+}
+
+.detail h5 {
+  text-align: center;
+  margin-top: 4px;
+}
+
+.hide {
+  display: none;
 }
